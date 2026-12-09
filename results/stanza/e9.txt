@@ -1,0 +1,36 @@
+CEC pairs: {'aligned pairs': 715, 'causal relations': 948, 'cross-sentence pairs': 223, 'dropped: cause and effect are one event': 2, 'dropped: event without a Denoter': 8, 'intra-sentence pairs': 717}
+
+Shapes of intra-sentence causal pairs
+n	direct	chain	fork	same	no path
+715	11.6% (83)	9.4% (67)	79.0% (565)	0.0% (0)	0.0% (0)
+
+E9. Direct pairs: English table against the order rule (decides C8)
+pairs	n	order%	rule%	difference	95%CI
+direct	83	97.6	92.8	-4.8	[-11.1, +1.2]
+lookups: type/relation/default 11/71/1
+
+Secondary: pairs without a direct link (chain and fork rules against the order rule)
+pairs	n	order%	rule%	difference	95%CI
+no direct link	632	97.3	90.7	-6.6	[-9.5, -4.0]
+chain	67	97.0	79.1	-17.9	[-30.8, -7.0]
+fork	565	97.3	92.0	-5.3	[-8.3, -2.8]
+all intra	715	97.3	90.9	-6.4	[-9.3, -3.9]
+
+Secondary: Method 2 (logistic regression) against Method 1 (tables), all intra-sentence pairs
+pairs	n	M1%	M2%	difference	95%CI	same decision%
+all intra	715	90.9	76.9	-14.0	[-17.8, -10.3]	83.5
+direct	83	92.8	77.1	-15.7	[-24.4, -8.1]	84.3
+
+Secondary: direct pairs whose dependent comes first: 73.5% (n=83)
+Dependent event is the cause, by relation (direct pairs)
+advcl	100% (34)
+xcomp	94% (16)
+parataxis	0% (13)
+ccomp	67% (6)
+obl	100% (5)
+nsubj	100% (4)
+obj	33% (3)
+conj	0% (1)
+punct	0% (1)
+
+results/2026-12-05_cec_check_sheet_udpipe.csv exists; the check sheet is not rewritten

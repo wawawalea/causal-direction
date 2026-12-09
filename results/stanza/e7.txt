@@ -1,0 +1,95 @@
+Shapes of intra-sentence causal pairs (share of pairs, all splits)
+lang	n	direct	chain	fork	same	no path
+en	1889	37.7% (713)	33.0% (624)	29.2% (552)	0.0% (0)	0.0% (0)
+da	936	29.0% (271)	34.7% (325)	36.3% (340)	0.0% (0)	0.0% (0)
+es	963	32.3% (311)	26.6% (256)	41.1% (396)	0.0% (0)	0.0% (0)
+tr	3539	28.7% (1014)	31.1% (1102)	40.2% (1423)	0.0% (0)	0.0% (0)
+ur	748	20.3% (152)	16.2% (121)	63.5% (475)	0.0% (0)	0.0% (0)
+
+Fork table. English train forks with two different branch relations: 306. Keys with >= 5 pairs and a majority: 14
+branch relations	n	branch that holds the cause
+nsubj + obl	39	obl (27 of 39)
+advcl + obj	30	advcl (22 of 30)
+nsubj + xcomp	24	nsubj (21 of 24)
+advcl + nsubj	24	nsubj (19 of 24)
+advcl + obl	23	obl (15 of 23)
+conj + obj	17	obj (15 of 17)
+conj + nsubj	17	nsubj (13 of 17)
+obj + obl	17	obl (14 of 17)
+nsubj + obj	14	nsubj (14 of 14)
+advcl + xcomp	11	advcl (10 of 11)
+advcl + conj	11	advcl (9 of 11)
+obl + parataxis	8	obl (7 of 8)
+conj + obl	7	obl (7 of 7)
+ccomp + obl	5	obl (3 of 5)
+
+Relation scores (share of English train forks in which the branch with this relation holds the cause)
+relation	n	score
+obl	103	73%
+appos	7	71%
+compound	7	71%
+nmod	13	69%
+nsubj	134	64%
+advcl	105	54%
+ccomp	15	53%
+obj	83	36%
+acl	11	27%
+conj	65	18%
+xcomp	44	18%
+parataxis	19	16%
+
+E7. Direction accuracy on intra-sentence causal pairs without a direct link (decides C6)
+lang	n	order%	path%	difference	95%CI
+en	468	59.4	64.3	+4.9	[-3.0, +12.4]
+da	665	56.1	69.9	+13.8	[+7.7, +19.8]
+es	652	64.7	60.9	-3.8	[-9.7, +2.5]
+tr	2525	88.3	65.1	-23.1	[-25.2, -21.1]
+ur	596	83.7	71.0	-12.8	[-16.5, -8.7]
+
+Check: pairs with a direct link (repeats E6)
+lang	n	order%	path%	difference	95%CI
+en	284	52.5	79.2	+26.8	[+19.3, +34.5]
+da	271	53.1	86.3	+33.2	[+25.6, +40.5]
+es	311	61.1	75.6	+14.5	[+6.5, +22.6]
+tr	1014	94.1	91.7	-2.4	[-3.9, -0.9]
+ur	152	88.8	80.3	-8.6	[-14.1, -2.7]
+
+Secondary: chains
+lang	n	order%	path%	difference	95%CI	own-type rule%	levels: type/relation/default
+en	249	57.0	63.1	+6.0	[-5.4, +17.1]	50.2	189/54/6
+da	325	47.1	69.5	+22.5	[+12.7, +32.0]	59.7	222/83/20
+es	256	55.5	44.1	-11.3	[-20.9, -2.0]	59.8	178/69/9
+tr	1102	93.2	85.2	-8.0	[-10.1, -5.9]	70.6	289/793/20
+ur	121	78.5	70.2	-8.3	[-17.3, +0.8]	56.2	55/66/0
+
+Secondary: forks
+lang	n	order%	path%	difference	95%CI	decided by order%	tree-decided n	order% there	path% there	levels: pair/score
+en	219	62.1	65.8	+3.7	[-6.6, +14.3]	5.5	207	63.8	67.6	154/53
+da	340	64.7	70.3	+5.6	[-1.2, +12.1]	13.8	293	66.9	73.4	238/55
+es	396	70.7	71.7	+1.0	[-5.4, +7.7]	8.8	361	71.5	72.6	295/66
+tr	1423	84.5	49.6	-34.9	[-38.1, -31.5]	18.0	1167	87.4	44.9	388/779
+ur	475	85.1	71.2	-13.9	[-18.6, -9.4]	12.4	416	84.1	68.3	141/275
+
+Secondary: all intra-sentence causal pairs (E6 table + chain rule + fork rule)
+lang	n	order%	path%	difference	95%CI	decided by order%
+en	752	56.8	69.9	+13.2	[+6.9, +19.3]	1.6
+da	936	55.2	74.7	+19.4	[+14.5, +24.7]	5.0
+es	963	63.6	65.6	+2.1	[-2.7, +7.1]	3.6
+tr	3539	89.9	72.8	-17.2	[-18.8, -15.6]	7.2
+ur	748	84.8	72.9	-11.9	[-15.4, -8.6]	7.9
+
+Chains: the lower event is the cause, by relation of the branch node (all splits)
+lang	advcl	conj	nsubj	obj	obl	nmod	xcomp	ccomp	acl
+en	56 (146)	38 (63)	58 (45)	55 (77)	65 (153)	62 (32)	74 (19)	76 (17)	48 (44)
+da	74 (43)	31 (52)	56 (18)	59 (27)	78 (99)	60 (20)	100 (2)	83 (6)	30 (23)
+es	63 (62)	44 (27)	65 (20)	40 (15)	45 (62)	53 (19)	0 (3)	100 (2)	38 (26)
+tr	97 (69)	15 (104)	93 (189)	94 (122)	97 (327)	84 (101)	-	100 (43)	85 (99)
+ur	76 (21)	10 (10)	35 (17)	80 (15)	89 (19)	56 (18)	-	-	9 (11)
+
+Secondary: order rule on cross-sentence causal pairs
+lang	n	order%
+en	68	86.8
+da	441	70.5
+es	349	80.2
+tr	1798	81.1
+ur	231	71.0

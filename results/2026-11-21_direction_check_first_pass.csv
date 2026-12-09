@@ -1,0 +1,101 @@
+id,shape,first_pass,note
+en-001,direct,structure,plague deaths: the parser reads plague as a verb
+en-002,direct,ok,
+en-003,direct,ok,
+en-004,direct,ok,
+en-005,direct,ok,gold direction doubtful: lockdown as the cause of found
+en-006,direct,ok,
+en-007,direct,ok,
+en-008,direct,ok,
+en-009,direct,ok,gold direction doubtful: built as the cause of Races
+en-010,direct,ok,
+en-011,chain,ok,
+en-012,chain,structure,spreading should attach to struck
+en-013,chain,ok,
+en-014,chain,ok,
+en-015,chain,ok,
+en-016,fork,structure,TARGET is the root; gold direction doubtful
+en-017,fork,structure,suffers should be the main verb
+en-018,fork,structure,experienced should attach to accident
+en-019,fork,ok,
+en-020,fork,ok,
+da-021,direct,label,adverbial clause labeled advmod
+da-022,direct,label,adverbial clause labeled advmod
+da-023,direct,ok,
+da-024,direct,ok,
+da-025,direct,ok,
+da-026,direct,ok,
+da-027,direct,ok,
+da-028,direct,structure,angreb is the subject and plyndringer the object of betød
+da-029,direct,ok,
+da-030,direct,ok,
+da-031,chain,ok,
+da-032,chain,structure,flygte should attach to forværret
+da-033,chain,label,
+da-034,chain,structure,the grundet phrase is attached through revet
+da-035,chain,ok,
+da-036,fork,structure,højeste should be the root
+da-037,fork,label,
+da-038,fork,label,
+da-039,fork,ok,
+da-040,fork,label,
+es-041,direct,ok,
+es-042,direct,ok,
+es-043,direct,ok,
+es-044,direct,label,gerund clause labeled acl
+es-045,direct,ok,
+es-046,direct,ok,
+es-047,direct,label,accidente labeled obj
+es-048,direct,ok,
+es-049,direct,ok,
+es-050,direct,ok,
+es-051,chain,ok,
+es-052,chain,structure,"list of category names, not a sentence"
+es-053,chain,ok,
+es-054,chain,ok,
+es-055,chain,label,
+es-056,fork,ok,
+es-057,fork,ok,
+es-058,fork,label,
+es-059,fork,ok,
+es-060,fork,label,
+tr-061,direct,ok,
+tr-062,direct,structure,Fırtınanın is the subject of dönüşmesi
+tr-063,direct,ok,
+tr-064,direct,ok,
+tr-065,direct,ok,
+tr-066,direct,ok,
+tr-067,direct,unsure,
+tr-068,direct,ok,
+tr-069,direct,ok,
+tr-070,direct,ok,
+tr-071,chain,label,
+tr-072,chain,ok,
+tr-073,chain,ok,
+tr-074,chain,structure,artışına should attach to açan
+tr-075,chain,ok,
+tr-076,fork,label,
+tr-077,fork,lvc,kaldı is the compound dependent of zorunda
+tr-078,fork,structure,"list of links, not a sentence"
+tr-079,fork,structure,"list fragment, not a sentence"
+tr-080,fork,lvc,verebilirdi is the compound dependent of karar
+ur-081,direct,ok,
+ur-082,direct,ok,
+ur-083,direct,ok,
+ur-084,direct,ok,
+ur-085,direct,ok,
+ur-086,direct,label,
+ur-087,direct,ok,
+ur-088,direct,label,
+ur-089,direct,ok,
+ur-090,direct,label,
+ur-091,chain,structure,the main predicate is attached below the relative clause
+ur-092,chain,label,
+ur-093,chain,ok,
+ur-094,chain,ok,
+ur-095,chain,unsure,
+ur-096,fork,structure,the subject is attached as nmod of a place name
+ur-097,fork,lvc,both events are compound dependents of light verbs
+ur-098,fork,structure,long path through several clauses; also a compound dependent
+ur-099,fork,lvc,the second event sits under a compound dependent of a light verb
+ur-100,fork,structure,"list fragment, not a sentence"

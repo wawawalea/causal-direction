@@ -1,0 +1,101 @@
+id,doc,event_1,event_2,shape,path,gold_cause,rule_cause,rule_correct,check_gold_ok,check_parse_ok,check_notes,checked_by
+zh-001,火灾/安康发生多起山林火灾多数为使用明火不当引发.xml,碰撞#21,产生#22,direct,碰撞#21 --advcl--> 产生#22,碰撞#21,碰撞#21,1,ok,ok,,team
+zh-002,火灾/洪都拉斯首都一市场发生火灾.xml,蔓#27,影响#41,direct,蔓#27 --nsubj--> 影响#41,蔓#27,蔓#27,1,ok,not ok,"spreading (蔓延) and affecting (影响) is two coordinated predicates joined by 并, so it should be conj not nsubj.",team
+zh-003,交通事故/八达岭高速因多车追尾3人死亡封闭7小时.xml,事发#1,散落#6,direct,事发#1 --advcl--> 散落#6,事发#1,事发#1,1,ok,ok,,team
+zh-004,地震/四川汶川地震致重庆4名学生死亡100多人受伤.xml,发生垮#8,掩埋#27,direct,掩埋#27 --parataxis--> 发生垮#8,发生垮#8,发生垮#8,1,ok,ok,,team
+zh-005,食物中毒/广东湛江21名小学生疑因食用不洁食物中毒.xml,吃#13,出现#22,direct,吃#13 --xcomp--> 出现#22,吃#13,出现#22,0,ok,not ok,"因…吃了…后 is an adverbial clause, so 吃 should be advcl of 出现, not xcomp.",team
+zh-006,食物中毒/哈尔滨40名小学生疑似食物中毒入院治疗.xml,出现#20,送往#32,direct,送往#32 --parataxis--> 出现#20,出现#20,出现#20,1,ok,ok,,team
+zh-007,火灾/广州白云区大火：一家六口死亡.xml,烟熏#10,致死#11,direct,烟熏#10 --xcomp--> 致死#11,烟熏#10,致死#11,0,ok,not ok,"因烟熏 is a cause adjunct marked by 因, so 烟熏 should be advcl/obl of 致死, not xcomp. ",team
+zh-008,恐怖袭击/埃及西奈半岛爆炸案.xml,爆炸#5,丧生#13,direct,丧生#13 --parataxis--> 爆炸#5,爆炸#5,爆炸#5,1,ok,not ok,"the 由于 clause is subordinate, so it should be 爆炸 --advcl--> 丧生 with 丧生 as head. The parse inverts the head and uses parataxis. The rule only got the right answer by chance.",team
+zh-009,食物中毒/哈尔滨40名小学生疑似食物中毒入院治疗.xml,吃#15,出现#20,direct,吃#15 --ccomp--> 出现#20,吃#15,吃#15,1,ok,not ok,"吃完午饭后 is a temporal adverbial clause, so the label should be advcl, not ccomp.",team
+zh-010,火灾/吉尔吉斯中海市场发生火灾，无中方人员伤亡.xml,火灾#2,烧毁#14,direct,火灾#2 --obl--> 烧毁#14,火灾#2,火灾#2,1,ok,ok,,team
+zh-011,地震/四川汶川县发生7.8级地震西安城区有强烈震感.xml,赶到#18,控制#24,direct,赶到#18 --ccomp--> 控制#24,赶到#18,赶到#18,1,ok,not ok,"the 由于 clause should be advcl, not ccomp. Also, the main-clause head is 得到 (控制 is its object), so the correct path is 赶到 -advcl-> 得到.",team
+zh-012,食物中毒/广东湛江21名小学生疑因食用不洁食物中毒.xml,出现#10,送到#16,direct,出现#10 --advcl--> 送到#16,出现#10,出现#10,1,ok,not ok,"出现…并被…送到 is coordination with 并, so 送到 should be conj of 出现.",team
+zh-013,交通事故/江西景德镇客车相撞致5人死亡20余人受伤.xml,相撞#43,死亡#59,direct,死亡#59 --parataxis--> 相撞#43,相撞#43,相撞#43,1,ok,ok,,team
+zh-014,恐怖袭击/伊拉克3月恐怖袭击和暴力冲突致死592人.xml,死亡#43,受伤#47,direct,受伤#47 --ccomp--> 死亡#43,死亡#43,受伤#47,0,not ok,not ok,"死亡 and 受伤 are parallel results of the attacks and conflict (导致592人死亡、1234人受伤). Deaths do not cause injuries, so this is not a causal pair. 受伤 is coordinated with 死亡 by the (、), so it should be conj, not ccomp.",team
+zh-015,食物中毒/江苏丹阳近百学生食物中毒警方展开调查.xml,吃#30,恶心#37,direct,恶心#37 --obj--> 吃#30,吃#30,恶心#37,0,ok,not ok,恶心 is not the object of 吃 (the object is 早餐). 因为吃了…后 should be advcl of 恶心.,team
+zh-016,交通事故/怒江兰坪发生一起交通事故.xml,因失血#31,死亡#33,direct,死亡#33 --obj--> 因失血#31,因失血#31,死亡#33,0,ok,not ok,因失血过多 should be advcl/obl of 死亡,team
+zh-017,地震/四川汶川地震致重庆4名学生死亡100多人受伤.xml,发生垮#8,死亡#21,direct,死亡#21 --parataxis--> 发生垮#8,发生垮#8,发生垮#8,1,ok,ok,this document is the same as #5.,team
+zh-018,交通事故/潍坊一辆捷达轿车为躲过路行人.xml,事故#15,车#19,direct,事故#15 --nmod--> 车#19,事故#15,事故#15,1,ok,not ok,"event_2 anchor 车 is only half of 堵车. 事故 is nsubj of 导致, and 堵车 is its object/complement. nmod 事故→车 is wrong and skips 导致, so the pair is not actually directly linked.",team
+zh-019,恐怖袭击/巴基斯坦发生自杀式爆炸袭击百多人死亡.xml,爆炸#1,取消#7,direct,爆炸#1 --advcl--> 取消#7,爆炸#1,爆炸#1,1,ok,not ok,"the head of 爆炸发生后 is 发生, with 爆炸 as its nsubj, so the correct path is 爆炸 -nsubj-> 发生 -advcl-> 取消.",team
+zh-020,食物中毒/新加坡137人食物中毒两人死亡.xml,食用#11,中毒#21,direct,食用#11 --xcomp--> 中毒#21,食用#11,中毒#21,0,ok,not ok,"在…食用了…后 is an adverbial clause, so the label should be advcl, not xcomp.",team
+zh-021,火灾/地中海沿岸5国大火蔓延.xml,出现#14,发布#25,direct,发布#25 --parataxis--> 出现#14,出现#14,出现#14,1,ok,ok,,team
+zh-022,交通事故/丽景北街发生一起交通事故.xml,撞上#24,死亡#41,direct,死亡#41 --parataxis--> 撞上#24,撞上#24,撞上#24,1,ok,not ok,"死亡 is the complement of the causative verb 致, and the 致 clause attaches to 撞上. The direct parataxis 死亡→撞上 skips 致, although the rule still gets the right answer.",team
+zh-023,食物中毒/北京40余工人食用扁豆后集体呕吐.xml,食用#17,出现#22,direct,食用#17 --xcomp--> 出现#22,食用#17,出现#22,0,ok,not ok,"在食用扁豆后 is an adverbial clause, so the label should be advcl, not xcomp.",team
+zh-024,火灾/虹口区赤峰路373弄一民住宅起火无人员伤亡.xml,起火#23,焰夹#26,direct,焰夹#26 --parataxis--> 起火#23,起火#23,起火#23,1,ok,ok,,team
+zh-025,火灾/南宁步行街起火十几间房子被烧百人安全疏散.xml,战#11,灭#21,direct,战#11 --nsubj--> 灭#21,战#11,战#11,1,ok,not ok,"战 and 灭 are consecutive predicates of the same subject (150多人), so the label should be conj/parataxis. nsubj is wrong.",team
+zh-026,交通事故/澄城一工商执法车撞上摩托车2人死亡1人重伤.xml,骨折#53,抢救#58,direct,骨折#53 --nmod--> 抢救#58,骨折#53,骨折#53,1,ok,not ok,"因头骨骨折 is a cause adjunct of the main predicate, so 骨折 should be advcl/obl, not nmod.","team (gold), Claude (parse)"
+zh-027,地震/四川汶川地震致重庆4名学生死亡100多人受伤.xml,生垮#18,重伤#31,direct,重伤#31 --parataxis--> 生垮#18,生垮#18,生垮#18,1,not ok,ok,"Comma-separated list clauses joined by parataxis, as in zh-004; segmentation cuts 发生垮塌.","team (gold), Claude (parse)"
+zh-028,恐怖袭击/伊拉克3月恐怖袭击和暴力冲突致死592人.xml,袭击#35,冲突#38,direct,冲突#38 --conj--> 袭击#35,袭击#35,袭击#35,1,not ok,ok,"袭击 and 冲突 are coordinated subjects of 导致 (joined by 和), not cause and effect. The conj arc itself is right.",Claude (AI assistant)
+zh-029,交通事故/加纳发生重大交通事故致14人死亡.xml,死#10,事故#14,direct,事故#14 --obj--> 死#10,事故#14,事故#14,1,ok,not ok,"死于…事故: 于 marks an oblique, so 事故 should be obl of 死, not obj.",Claude (AI assistant)
+zh-030,交通事故/甘肃永登发生3车追尾事故致4死7伤.xml,失控#40,撞上#41,direct,失控#40 --advcl--> 撞上#41,失控#40,失控#40,1,ok,ok,,Claude (AI assistant)
+zh-031,食物中毒/河南卢氏县婚宴致91人食物中毒.xml,参加#11,出现#14,direct,出现#14 --xcomp--> 参加#11,参加#11,参加#11,1,ok,not ok,"参加婚宴后 is a temporal adverbial clause, so 参加 should be advcl of 出现; the parse inverts head and dependent.",Claude (AI assistant)
+zh-032,交通事故/澄城一工商执法车撞上摩托车2人死亡1人重伤.xml,翻倒#63,机压#68,direct,机压#68 --ccomp--> 翻倒#63,翻倒#63,机压#68,0,ok,not ok,"Segmentation splits 司机 (机压). 翻倒在地 and 将…压在车下 are consecutive predicates (conj), not ccomp.",Claude (AI assistant)
+zh-033,食物中毒/江苏丹阳近百学生食物中毒警方展开调查.xml,昏迷#35,急送#38,direct,昏迷#35 --ccomp--> 急送#38,昏迷#35,昏迷#35,1,ok,not ok,"昏迷 and 急送 are consecutive predicates of the same subject, so conj/parataxis, not ccomp.",Claude (AI assistant)
+zh-034,恐怖袭击/昆明火车站恐怖袭击27人遇难一百多人受伤.xml,证实#2,受伤#17,direct,受伤#17 --parataxis--> 证实#2,证实#2,证实#2,1,not ok,not ok,"证实 (officials confirmed) does not cause injuries, so this is not a causal pair. The casualty clause is the content of 证实, with 受伤 coordinated with 死亡 under 造成.",Claude (AI assistant)
+zh-035,交通事故/怒江兰坪发生一起交通事故.xml,因失血#36,死亡#38,direct,死亡#38 --obj--> 因失血#36,因失血#36,死亡#38,0,ok,not ok,"Same as zh-016: 因失血过多 should be advcl/obl of 死亡, not its object.",Claude (AI assistant)
+zh-036,火灾/虹口区赤峰路373弄一民住宅起火无人员伤亡.xml,起火#23,烧毁#38,direct,烧毁#38 --parataxis--> 起火#23,起火#23,起火#23,1,ok,ok,"Comma-separated clauses joined by parataxis, as in zh-024.",Claude (AI assistant)
+zh-037,火灾/象州一超市突发大火火魔吞噬140余万元商品.xml,扑救#26,灭#32,direct,扑救#26 --obl--> 灭#32,扑救#26,扑救#26,1,ok,ok,"经过…扑救 is an oblique of the main verb, so obl is right; segmentation cuts 扑灭.",Claude (AI assistant)
+zh-038,地震/四川汶川地震致重庆4名学生死亡100多人受伤.xml,学垮#6,死亡#12,direct,死亡#12 --parataxis--> 学垮#6,学垮#6,学垮#6,1,ok,ok,Comma clauses joined by parataxis; segmentation cuts 小学垮塌.,Claude (AI assistant)
+zh-039,食物中毒/罗马尼亚36名中学生集体食物中毒.xml,食用#22,中毒#26,direct,食用#22 --xcomp--> 中毒#26,食用#22,中毒#26,0,ok,not ok,"因食用… is a cause adjunct, so advcl/obl, not xcomp (as in zh-007).",Claude (AI assistant)
+zh-040,交通事故/武黄高速6车追尾引发大火致3人死亡.xml,撞上#16,起#25,direct,起#25 --mark--> 撞上#16,撞上#16,起#25,0,ok,not ok,"mark is for subordinating words. 起火 heads its own clause (parataxis of 撞上), and segmentation cuts 起火.",Claude (AI assistant)
+zh-041,交通事故/两名中国游客在澳遭遇交通事故.xml,碰撞#27,死#30,direct,死#30 --obj--> 碰撞#27,碰撞#27,死#30,0,ok,not ok,"碰撞 is the object of 发生, and 一死一伤 is a separate clause (parataxis of 发生), not an object of 碰撞.",Claude (AI assistant)
+zh-042,火灾/安康发生多起山林火灾多数为使用明火不当引发.xml,发现#2,扑灭#11,direct,发现#2 --xcomp--> 扑灭#11,发现#2,扑灭#11,0,ok,not ok,"因发现及时 is a cause clause, so advcl, not xcomp.",Claude (AI assistant)
+zh-043,交通事故/104国道浙江温岭段发生翻车事故致2死2伤.xml,撞击#10,变形#12,direct,撞击#10 --obl--> 变形#12,撞击#10,撞击#10,1,ok,ok,"因…撞击 is a cause oblique marked by 因, so obl is right.",Claude (AI assistant)
+zh-044,食物中毒/陕西丹凤54名中学生食用生豆角中毒.xml,调查#2,确定#7,direct,调查#2 --obl--> 确定#7,调查#2,调查#2,1,ok,ok,"经调查 is an oblique of 确定, so obl is right.",Claude (AI assistant)
+zh-045,交通事故/面包车超车侧翻伤两人.xml,超车#30,侧翻#32,direct,超车#30 --xcomp--> 侧翻#32,超车#30,侧翻#32,0,ok,not ok,"在超车时 is a temporal adverbial, so advcl (or obl), not xcomp.",Claude (AI assistant)
+zh-046,食物中毒/龙岗一小食店发生一起疑似中毒事件.xml,出现#33,送院#38,direct,送院#38 --ccomp--> 出现#33,出现#33,送院#38,0,ok,not ok,"出现…被送院 are consecutive predicates, so conj/parataxis, not ccomp.",Claude (AI assistant)
+zh-047,地震/四川汶川地震致重庆4名学生死亡100多人受伤.xml,发生垮#8,受#15,direct,受#15 --parataxis--> 发生垮#8,发生垮#8,发生垮#8,1,ok,ok,Same structure as zh-004; segmentation cuts 受伤.,Claude (AI assistant)
+zh-048,食物中毒/华县突发疑似食物中毒事件.xml,办理#20,举办#22,direct,办理#20 --advcl--> 举办#22,办理#20,办理#20,1,ok,ok,"为…办理丧事 precedes 举办 as its reason, so advcl is acceptable.",Claude (AI assistant)
+zh-049,交通事故/昆明立交桥3车相撞致5死2伤.xml,相撞#23,起#25,direct,相撞#23 --advcl--> 起#25,相撞#23,相撞#23,1,ok,ok,"相撞后 is a temporal clause, so advcl is right; segmentation cuts 起火.",Claude (AI assistant)
+zh-050,食物中毒/湖北襄樊一所学校22名学生食物中毒.xml,学喊#14,疼离#16,direct,学喊#14 --advcl--> 疼离#16,学喊#14,学喊#14,1,ok,ok,"The clause structure (喊肚子疼 → 离开教室) is right, but segmentation cuts both triggers (同学喊, 疼离开).",Claude (AI assistant)
+zh-051,食物中毒/江苏丹阳近百学生食物中毒警方展开调查.xml,吃#30,呕吐#39,chain,呕吐#39 --conj--> 恶心#37 --obj--> 吃#30,吃#30,呕吐#39,0,ok,not ok,"呕吐 --conj--> 恶心 is fine, but 恶心 is not the object of 吃 (the object is 早餐); 因为吃了…后 should be advcl of 恶心.",team
+zh-052,交通事故/北京北六环4车连撞拥堵10公里长达两个多小时.xml,事发#1,横在#11,chain,横在#11 --compound--> 路#12 --nmod--> 中央#13 --obj--> 事发#1,事发#1,横在#11,0,ok,not ok,"事发后 is a temporal adverbial, so 事发 should be advcl of 横在; the compound/nmod/obj path through 路 and 中央 is wrong.",team
+zh-053,交通事故/河南承载学生事故车辆超载19人2名司机被刑拘.xml,碰撞#46,死亡#59,chain,碰撞#46 --xcomp--> 发生#45 --ccomp--> 由#35 --advcl--> 造成#48 --advcl--> 死亡#59,碰撞#46,碰撞#46,1,ok,not ok,"碰撞 is the object of 发生, not xcomp, and the path detours through 由 (from 由南向北). 死亡 heads its own clause after 造成…受损, so the advcl links do not fit.",team
+zh-054,食物中毒/上海一家公司70多名员工食物中毒.xml,出现#49,送往#56,chain,出现#49 --ccomp--> 有#47 --advcl--> 送往#56,出现#49,出现#49,1,ok,ok,,team
+zh-055,交通事故/海口小货车商务车相撞致2死4伤.xml,相撞#26,死#29,chain,死#29 --clf--> 伤#31 --obj--> 造成#27 --xcomp--> 相撞#26,相撞#26,相撞#26,1,ok,not ok,,team
+zh-056,交通事故/海口小货车商务车相撞致2死4伤.xml,相撞#26,伤#31,chain,伤#31 --obj--> 造成#27 --xcomp--> 相撞#26,相撞#26,相撞#26,1,ok,not ok,,team
+zh-057,交通事故/武黄高速6车追尾引发大火致3人死亡.xml,路堵塞#28,停#30,chain,路堵塞#28 --obj--> 道#27 --ccomp--> 停#30,路堵塞#28,路堵塞#28,1,ok,not ok,,team
+zh-058,火灾/草垛夜间连连失火消防4小时扑救15起.xml,起火#44,请求#49,chain,起火#44 --parataxis--> 道#26 --advcl--> 请求#49,起火#44,起火#44,1,ok,not ok,,team
+zh-059,恐怖袭击/巴基斯坦首都万豪酒店爆炸至少60死逾200伤.xml,爆炸#17,塌#20,chain,塌#20 --nmod--> 厅#24 --nmod--> 天花#26 --obj--> 爆炸#17,爆炸#17,塌#20,0,ok,not ok,,team
+zh-060,交通事故/合宁高速三车相撞5死2伤.xml,冲击#11,撞上#13,chain,冲击#11 --obj--> 受到#7 --advcl--> 撞上#13,冲击#11,冲击#11,1,ok,ok,,team
+zh-061,食物中毒/日本旅馆饭菜导致72名观光客集体食物中毒.xml,分析#6,提供#23,chain,提供#23 --acl--> 晚饭#25 --parataxis--> 分析#6,提供#23,分析#6,0,not ok,ok,,team
+zh-062,地震/印尼中爪哇省地震造成重大伤亡.xml,说#4,地震造#7,chain,地震造#7 --nsubj--> 成#8 --acl--> 人数#11 --nsubj--> 达#13 --ccomp--> 说#4,说#4,地震造#7,0,not ok,ok,,team
+zh-063,恐怖袭击/联合国驻伊办事处救援基本停止至少24人死亡.xml,爆炸#15,受伤#24,chain,爆炸#15 --advcl--> 至少造#16 --advcl--> 成#17 --advcl--> 死亡#20 --advcl--> 受伤#24,爆炸#15,爆炸#15,1,ok,not ok,,team
+zh-064,恐怖袭击/联合国驻伊办事处救援基本停止至少24人死亡.xml,爆炸#15,死亡#20,chain,爆炸#15 --advcl--> 至少造#16 --advcl--> 成#17 --advcl--> 死亡#20,爆炸#15,爆炸#15,1,ok,not ok,,team
+zh-065,交通事故/四川广邻高速发生连环追尾交通事故.xml,事故#38,死亡#43,chain,事故#38 --obj--> 发生#31 --advcl--> 致#40 --advcl--> 死亡#43,事故#38,事故#38,1,ok,not ok,,team
+zh-066,地震/俄罗斯地震死亡人数升至12人.xml,说#12,地震#14,chain,地震#14 --nsubj--> 造#17 --ccomp--> 说#12,说#12,地震#14,0,not ok,ok,,team
+zh-067,火灾/虹口区赤峰路373弄一民住宅起火无人员伤亡.xml,起火#23,冲出#29,chain,冲出#29 --ccomp--> 焰夹#26 --parataxis--> 起火#23,起火#23,起火#23,1,ok,not ok,,team
+zh-068,地震/上海：高层建筑普遍有震感但不会造成危害.xml,定#29,地震#44,chain,地震#44 --obj--> 发生#42 --xcomp--> 定#29,定#29,定#29,1,not ok,not ok,,team
+zh-069,交通事故/弹了弹烟灰丢了一条命开车千万别做小动作.xml,好#22,受伤#27,chain,好#22 --nmod--> 带#24 --obj--> 没有#20 --xcomp--> 受伤#27,好#22,受伤#27,0,ok,not ok,,team
+zh-070,地震/四川成都余震已有四十四次市民均不愿回家.xml,塔倒#8,受伤#18,chain,受伤#18 --ccomp--> 有#16 --parataxis--> 塔倒#8,塔倒#8,塔倒#8,1,not ok,not ok,,team
+zh-071,交通事故/浙江黄岩一客车与轿车相撞两死两重伤数人轻伤.xml,撞得#4,卡#9,chain,卡#9 --nsubj--> 在#10 --parataxis--> 撞得#4,撞得#4,撞得#4,1,ok,not ok,,team
+zh-072,食物中毒/澳门141人食物中毒与进食“问题生蚝”有关.xml,用#33,不适#36,chain,用#33 --advcl--> 出现#35 --cop--> 不适#36,用#33,不适#36,0,ok,not ok,,team
+zh-073,食物中毒/湖北襄樊一所学校22名学生食物中毒.xml,喊肚#25,带#32,chain,喊肚#25 --nmod--> 子疼#26 --nmod--> 带#32,喊肚#25,喊肚#25,1,ok,not ok,,team
+zh-074,交通事故/交通事故导致司机被困.xml,切割#41,救出#50,chain,切割#41 --xcomp--> 掉#42 --advcl--> 救出#50,切割#41,切割#41,1,ok,not ok,,team
+zh-075,食物中毒/内蒙古一所小学发生疑似食物中毒68人发病.xml,发病#4,诊断#15,chain,诊断#15 --advcl--> 中毒#19 --parataxis--> 发病#4,发病#4,发病#4,1,ok,not ok,,team
+zh-076,恐怖袭击/俄罗斯发生别斯兰人质事件.xml,劫#28,死亡#35,fork,[劫#28 --advcl-->] [死亡#35 --ccomp-->] 造成#32,劫#28,劫#28,1,ok,not ok,"劫 heads the first clause and 造成 should attach to it (parataxis/conj); the parse makes 劫 an advcl of 造成, inverting the two clauses. 死亡 under 造成 is right.",Claude (AI assistant)
+zh-077,地震/尼加拉瓜太平洋海域发生６.６级地震.xml,余震#4,中断#26,fork,[余震#4 --conj--> 地震#2 --nsubj-->] [中断#26 --obj--> 出现#25 --parataxis-->] 引发#5,余震#4,余震#4,1,ok,ok,,Claude (AI assistant)
+zh-078,交通事故/香港长青隧道5车相撞1人亡.xml,停下#34,车#42,fork,[停下#34 --parataxis-->] [车#42 --nsubj--> 不及#43 --parataxis-->] 发生#2,停下#34,停下#34,1,ok,ok,"Both clauses attach to 发生 by parataxis, which fits; the effect trigger 刹车 is cut by segmentation.",Claude (AI assistant)
+zh-079,地震/四川地震对云南有一定影响部分地区房屋已出现倒损.xml,震感#11,晃动#20,fork,[震感#11 --cop-->] [晃动#20 --parataxis-->] 强烈#13,震感#11,震感#11,1,not ok,not ok,"震感 (how strongly the quake is felt) and 晃动 are both effects of the earthquake; feeling the tremor does not cause the houses to sway. 震感 should be nsubj of 强烈, not cop.",Claude (AI assistant)
+zh-080,交通事故/海文高速小汽车交通事故致1死8伤.xml,事故#44,困#51,fork,[事故#44 --obj-->] [困#51 --parataxis-->] 发生#42,事故#44,困#51,0,ok,ok,,Claude (AI assistant)
+zh-081,交通事故/渝邻高速重庆段两车相撞致4人死亡.xml,相撞#27,起火#31,fork,[相撞#27 --ccomp--> 邻#17 --parataxis-->] [起火#31 --parataxis-->] 证实#8,相撞#27,相撞#27,1,ok,not ok,"渝邻 is part of a highway name but is parsed as a verb heading the reported clause. 相撞 should head the object clause of 证实, and 起火 should attach to 相撞.",Claude (AI assistant)
+zh-082,交通事故/涉嫌骑车逃逸的男子今天上午已归案.xml,协查#9,归案#20,fork,[协查#9 --ccomp-->] [归案#20 --parataxis-->] 呼吁#6,协查#9,归案#20,0,ok,not ok,"…呼吁…后 is a temporal clause, so 呼吁 should be advcl of 归案; the parse inverts the two clauses.",Claude (AI assistant)
+zh-083,交通事故/八达岭高速因多车追尾3人死亡封闭7小时.xml,撞#15,夹#25,fork,[撞#15 --parataxis-->] [夹#25 --advcl--> 无法#28 --parataxis-->] 受损#8,撞#15,撞#15,1,ok,ok,,Claude (AI assistant)
+zh-084,地震/云南瑞丽地震19人受伤紧急转移受灾群众9496人.xml,地震共#1,损坏#56,fork,[地震共#1 --nsubj-->] [损坏#56 --obj--> 受到#55 --parataxis-->] 造成#2,地震共#1,地震共#1,1,ok,ok,"地震共 is a segmentation error, but the structure (nsubj of 造成, last clause by parataxis) is right.",Claude (AI assistant)
+zh-085,火灾/合川百年小吃店起大火疑因厨师炒咸菜导致.xml,冲楼#29,惊醒#36,fork,[冲楼#29 --obj-->] [惊醒#36 --parataxis-->] 临街#22,冲楼#29,惊醒#36,0,ok,not ok,"临街 is parsed as the main verb, but the main predicate is 突发 (大火). 冲楼 is cut by segmentation and should head the 浓烟 clause.",Claude (AI assistant)
+zh-086,交通事故/合阳发生重大交通事故7人死亡23人受伤.xml,相撞#44,受伤#53,fork,[相撞#44 --advcl--> 造成#46 --parataxis-->] [受伤#53 --parataxis-->] 发生#14,相撞#44,相撞#44,1,ok,not ok,"相撞 is made an advcl of 造成 (inverted), and 受伤 attaches straight to 发生, skipping 造成 and 死亡.",Claude (AI assistant)
+zh-087,交通事故/天门妇女结伴去打工京山遇车祸4死4伤.xml,相撞#20,轻伤#36,fork,[相撞#20 --parataxis-->] [轻伤#36 --parataxis-->] 发生#7,相撞#20,相撞#20,1,ok,not ok,"受轻伤 belongs to the result chain under 导致 (conj with 死亡), so attaching 轻伤 straight to 发生 skips 导致.",Claude (AI assistant)
+zh-088,交通事故/摩托车撞大货一死一伤.xml,相撞#7,伤#16,fork,[相撞#7 --advcl-->] [伤#16 --obj-->] 造成#9,相撞#7,相撞#7,1,ok,not ok,相撞 should head the sentence with 造成 attached to it; the parse inverts the two clauses (as in zh-076).,Claude (AI assistant)
+zh-089,交通事故/永胜发生特大车祸轿车和摩托车相撞造成3死两伤.xml,事故#4,受伤#35,fork,[事故#4 --obl-->] [受伤#35 --parataxis-->] 造成#7,事故#4,事故#4,1,ok,ok,"在…事故中 is an oblique of 造成, and the 而 clause attaches by parataxis.",Claude (AI assistant)
+zh-090,交通事故/加纳发生重大交通事故致14人死亡.xml,事故#29,死亡#35,fork,[事故#29 --obj-->] [死亡#35 --ccomp--> 确认#32 --parataxis-->] 发生#20,事故#29,死亡#35,0,ok,ok,,Claude (AI assistant)
+zh-091,交通事故/多哥发生重大交通事故致６３人死伤.xml,相撞#28,受伤#39,fork,[相撞#28 --ccomp--> 发生#24 --parataxis-->] [受伤#39 --xcomp--> 丧生#35 --ccomp--> 造成#31 --parataxis-->] 事故#14,相撞#28,相撞#28,1,ok,not ok,"The text holds two sentences and the parser treats them as one, so the top node 事故 is in the previous sentence. 相撞 modifies 事故 and is not ccomp of 发生; 受伤 is conj of 丧生, not xcomp.",Claude (AI assistant)
+zh-092,食物中毒/广东东山中学20余名学生疑似食物中毒.xml,吃#27,反胃#33,fork,[吃#27 --ccomp-->] [反胃#33 --obj-->] 出现#32,吃#27,吃#27,1,ok,not ok,"吃了…后 is a temporal adverbial clause, so advcl, not ccomp.",Claude (AI assistant)
+zh-093,恐怖袭击/印度连环爆炸案.xml,传出#10,受伤#27,fork,[传出#10 --advcl-->] [受伤#27 --ccomp--> 有#24 --parataxis-->] 造#17,传出#10,受伤#27,0,ok,not ok,"The trigger 传出 stands for the explosions, so the direction is right. The parse makes 传出 an advcl of 造成 (inverted), and segmentation cuts 造成.",Claude (AI assistant)
+zh-094,火灾/西安开往乌鲁木齐列车在隧道中起火.xml,清点#10,伤亡#16,fork,[清点#10 --amod--> 人数#11 --nsubj-->] [伤亡#16 --obj--> 无#14 --xcomp-->] 确认#13,清点#10,清点#10,1,not ok,not ok,"Counting people does not cause casualties, and the text says there were none; what 清点 leads to is the confirmation. 清点 is the verb taking 人数 as object, not its amod.",Claude (AI assistant)
+zh-095,地震/印度6.8级强震数百人伤亡西藏亚东7死23伤.xml,房屋倒#16,受伤#33,fork,[房屋倒#16 --conj-->] [受伤#33 --ccomp--> 包括#21 --advcl--> 由#35 --ccomp--> 造成#20 --parataxis-->] 发生#12,房屋倒#16,受伤#33,0,ok,not ok,"房屋倒塌 should be conj of 滑坡. The path to 受伤 runs through 由 from the next sentence (由于断电), because the parser missed the sentence boundary.",Claude (AI assistant)
+zh-096,火灾/衡水一商住楼大火女主人和两岁孩子遇难.xml,火灾#41,付之#48,fork,[火灾#41 --obj-->] [付之#48 --case--> 货物#46 --nmod--> 炬#50 --parataxis-->] 发生#40,火灾#41,付之#48,0,ok,not ok,"Segmentation cuts 付之一炬, and 付之 is attached as case of 货物; 付之一炬 should head the clause, with 货物 as its subject.",Claude (AI assistant)
+zh-097,交通事故/面包车超车侧翻伤两人.xml,侧翻#32,受伤#38,fork,[侧翻#32 --advcl-->] [受伤#38 --ccomp-->] 导致#34,侧翻#32,侧翻#32,1,ok,not ok,侧翻 should head the sentence with 导致 attached to it; the parse inverts the two clauses (as in zh-076).,Claude (AI assistant)
+zh-098,交通事故/赤峰市境内发生一起特大交通事故致3死2伤.xml,相撞#21,死亡#27,fork,[相撞#21 --ccomp--> 发生#15 --advcl-->] [死亡#27 --ccomp-->] 造成#24,相撞#21,相撞#21,1,ok,not ok,"相撞 modifies 事故 (the object of 发生) and is not ccomp of 发生, and 发生 is made an advcl of 造成 (inverted).",Claude (AI assistant)
+zh-099,恐怖袭击/巴基斯坦酒店发生爆炸袭击已致18人死亡.xml,爆炸#26,受伤#44,fork,[爆炸#26 --xcomp--> 发生#24 --parataxis-->] [受伤#44 --ccomp--> 有#40 --parataxis-->] 综合#1,爆炸#26,爆炸#26,1,ok,not ok,"爆炸 is part of the noun phrase 爆炸袭击事件, not xcomp of 发生, and both clauses attach to 综合 from the source line.",Claude (AI assistant)
+zh-100,地震/印度6.8级强震数百人伤亡西藏亚东7死23伤.xml,滑坡#14,死亡#28,fork,[滑坡#14 --obj-->] [死亡#28 --advcl--> 受伤#33 --ccomp--> 包括#21 --advcl--> 由#35 --ccomp--> 造成#20 --parataxis-->] 发生#12,滑坡#14,死亡#28,0,ok,not ok,Same sentence as zh-095. The path to 死亡 runs through 由 from the next sentence.,Claude (AI assistant)

@@ -1,0 +1,38 @@
+alignment: {'en': '5042/5042', 'da': '6386/6386', 'es': '11997/11997', 'tr': '10323/10323', 'ur': '3718/3718'}
+
+E1. Explicitness of intra-sentence pairs (share of causal pairs)
+lang	n_causal	free%	95%CI	bound%	none%	causal_word%	free%_in_NoRel	causal_share_free	causal_share_bound	causal_share_none	base%
+en	1889	82.5	[80.5, 84.4]	4.8	12.7	10.7	83.1	37.3	50.6	35.1	37.5
+da	936	86.4	[84.2, 88.6]	0.0	13.6	14.0	83.1	15.1	0.0	12.2	14.7
+es	963	81.0	[78.4, 83.5]	7.6	11.4	18.8	84.5	7.7	20.6	7.1	8.0
+tr	3539	31.5	[29.8, 33.3]	12.2	56.3	13.2	39.7	29.3	40.4	36.5	34.3
+ur	748	82.4	[79.4, 85.4]	6.3	11.4	14.7	78.3	20.9	31.8	13.5	20.1
+
+C1: Turkish free share minus English free share = -51.0 points, 95% CI [-53.6, -48.3]
+C1 rule: Turkish at least 10 points below English -> MET
+  da minus en: 3.9 [1.1, 6.7]
+  es minus en: -1.5 [-4.7, 1.6]
+  ur minus en: -0.2 [-4.0, 3.7]
+
+Link class: share of causal pairs / causal share of the class
+lang	advcl, finite	advcl, non-finite	conj	other direct	2 steps	3+ steps	no path
+en	3.3 / 73 (n=86)	11.8 / 70 (n=318)	3.7 / 31 (n=223)	19.0 / 44 (n=824)	32.5 / 44 (n=1402)	29.8 / 26 (n=2189)	0.0 / nan (n=0)
+da	2.1 / 28 (n=72)	3.5 / 26 (n=129)	6.2 / 16 (n=353)	17.1 / 15 (n=1089)	35.7 / 20 (n=1684)	35.4 / 11 (n=3059)	0.0 / nan (n=0)
+es	1.6 / 9 (n=160)	8.3 / 20 (n=393)	5.8 / 12 (n=478)	16.6 / 8 (n=1978)	31.0 / 10 (n=2935)	36.7 / 6 (n=6053)	0.0 / nan (n=0)
+tr	0.6 / 50 (n=40)	5.7 / 63 (n=323)	5.6 / 37 (n=543)	16.7 / 46 (n=1301)	32.5 / 41 (n=2792)	38.9 / 26 (n=5324)	0.0 / nan (n=0)
+ur	0.0 / nan (n=0)	2.7 / 40 (n=50)	1.2 / 10 (n=94)	16.4 / 27 (n=455)	33.2 / 25 (n=981)	46.5 / 16 (n=2138)	0.0 / nan (n=0)
+
+E7. Direct advcl link: causal share against the base rate
+lang	n_advcl	causal_share%	base%	odds_ratio	95%CI	share_of_causal_pairs%
+en	404	70.5	37.5	4.52	[3.63, 5.75]	15.1
+da	201	26.4	14.7	2.16	[1.55, 2.98]	5.7
+es	553	17.2	8.0	2.54	[2.00, 3.17]	9.9
+tr	363	61.4	34.3	3.19	[2.55, 4.05]	6.3
+ur	50	40.0	20.1	2.71	[1.43, 5.01]	2.7
+
+Most frequent free markers on the path, causal pairs (lemma: count)
+en to 514, and 392, of 259, in 188, for 123, as 109, after 103, by 91, with 85, that 76, from 44, due 42
+da at 267, og 236, af 112, i 95, for 85, til 81, ved 70, da 55, på 53, med 48, efter 47, som 41
+es y 231, de 167, en 122, a 105, por 90, que 89, del 74, con 74, al 36, para 34, como 31, tras 24
+tr ve 596, için 143, sonra 110, ile 73, olarak 43, dolayı 38, karşı 28, birlikte 23, üzere 19, ancak 18, veya 17, gibi 17
+ur کا 362, سے 137, میں 126, اور 118, بعد 44, وجہ 37, کو 37, لیے 35, پر 26, کہ 25, نے 21, ساتھ 12

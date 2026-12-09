@@ -1,0 +1,7 @@
+stanza==1.15.0
+scikit-learn==1.9.1
+numpy>=2.5
+conllu
+ufal.udpipe
+matplotlib
+spacy
